@@ -22,14 +22,6 @@ Jag erbjuder 20 minuters kostnadsfri konsultation via video. Boka en tid så kan
 
 {% endmessage %}
 
-{% message color:danger "title:Fullbokad" %}
-
-För närvarande är jag fullbokad. Söker du IFS individuellt kan jag sätta upp dig på min väntelista. Söker ni som par kan det eventuellt finnas utrymme.
-
-Från 1 januari 2026 kommer jag att gå upp i tid vilket betyder att jag kommer att kunna påbörja fler klienter.
-
-{% endmessage %}
-
 <div>
   <div style="display: inline-block; width: 50%; height: 10em; text-align: center; float: left">
     <img src="/img/Psykologforbundet-Medlem-i-Psykologforetagarna.png" style="width: 100%; height: 100%; object-fit: contain">
